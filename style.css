@@ -1,0 +1,16 @@
+.heading {
+    color: rgb(85, 41, 12);
+}
+.body {
+    background-color: rgb(255, 187, 124);
+    font-family: cursive;
+}
+.cen {
+    align-items: center;
+    display: flex;
+
+}
+
+.div1 {
+    margin-left: 50px;
+}
