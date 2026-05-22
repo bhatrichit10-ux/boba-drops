@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrong page :(</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="body buby cen">
+    <h2 class="cen">Ah its za wrong page!</h2>
+   <button class='btn cen' onclick="goBack()">Go back!</button>
+    <img src="https://http.cat/404" class="cen">
+    <audio id="bg-audio" autoplay>
+    <source src="boom.mp3" type="audio/mpeg">
+    Your browser blocked my audio!
+    </audio>
+    <script>
+        document.addEventListener('click', function() {
+    const audio = document.getElementById('bg-audio');
+    audio.play();
+}, { once: true }); 
+    function goBack() {
+        window.location.href = "/";
+    }
+</script>
+</body>
+</html>
